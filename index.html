@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khushboo ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family: 'Segoe UI';
+background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+color:#333;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* container */
+.container{
+padding:30px;
+animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* love card */
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+margin-bottom:20px;
+}
+
+/* main text */
+h1{
+color:#ff4d6d;
+font-size:24px;
+}
+
+.message{
+font-size:16px;
+margin-top:10px;
+line-height:1.6;
+}
+
+/* button */
+button{
+padding:10px 18px;
+margin:8px;
+border:none;
+border-radius:20px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+button:hover{
+transform:scale(1.1);
+}
+
+/* hearts */
+.heart{
+position:fixed;
+bottom:-10px;
+color:#ff4d6d;
+font-size:18px;
+animation:float 5s linear infinite;
+}
+@keyframes float{
+to{transform:translateY(-100vh);opacity:0;}
+}
+
+/* game text */
+#gameText{
+margin-top:10px;
+font-weight:bold;
+color:#d6336c;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+<h1>Dear Mistress Khushboo Gupta ❤️</h1>
+
+<div class="message">
+Aap sirf meri ho 💖<br><br>
+I lobhh you so muchhh ❤️<br><br>
+
+I'm really really sorry… 😔<br><br>
+
+Kabhi kabhi galti ho jaati hai, lekin dil se sirf aapki care karta hoon.<br>
+Aapki smile hi meri asli happiness hai… 💖
+</div>
+</div>
+
+<div class="card">
+<h2>Mini Love Games 🎮</h2>
+
+<button onclick="loveGame()">Love Meter ❤️</button>
+<button onclick="sorryGame()">Sorry Button 😔</button>
+<button onclick="choiceGame()">Choose ❤️</button>
+
+<div id="gameText"></div>
+</div>
+
+</div>
+
+<script>
+
+/* game 1 */
+function loveGame(){
+let percent = Math.floor(Math.random()*30)+70;
+document.getElementById("gameText").innerText =
+\"Love Level: \" + percent + \"% 💖 (Always high for you)\";
+}
+
+/* game 2 */
+function sorryGame(){
+document.getElementById("gameText").innerText =
+\"I'm really sorry… please smile na ❤️🥺\";
+}
+
+/* game 3 */
+function choiceGame(){
+document.getElementById("gameText").innerText =
+\"No matter what… I will always choose YOU 💖\";
+}
+
+/* floating hearts */
+setInterval(()=>{
+let h=document.createElement(\"div\");
+h.className=\"heart\";
+h.innerHTML=\"❤️\";
+h.style.left=Math.random()*100+\"vw\";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),5000);
+},300);
+
+</script>
+
+</body>
+</html>
